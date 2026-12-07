@@ -1,0 +1,1 @@
+ops-auditor ALL=(root) NOPASSWD: /usr/bin/systemctl status *, /usr/bin/journalctl *
