@@ -1,0 +1,7 @@
+Dec 07 19:18:25 nihal-vm sys-monitor[1204]: INFO: System healthy (Disk: 8%, Mem: 12, Failed SSH: 0)
+Dec 07 19:31:04 nihal-vm sys-monitor[1718]: INFO: System healthy (Disk: 8%, Mem: 12, Failed SSH: 0)
+-- Boot ad145709fd014deb8313ee99ae9bd3e5 --
+Dec 07 19:38:14 nihal-vm sys-monitor[1532]: INFO: System healthy (Disk: 8%, Mem: 12, Failed SSH: 0)
+Dec 07 19:41:01 nihal-vm sys-monitor[1691]: CRITICAL: fail2ban service is down
+Dec 07 19:41:01 nihal-vm sys-monitor[1695]: INFO: System healthy (Disk: 8%, Mem: 12, Failed SSH: 0)
+Dec 07 19:41:49 nihal-vm sys-monitor[1780]: INFO: System healthy (Disk: 8%, Mem: 12, Failed SSH: 0)
