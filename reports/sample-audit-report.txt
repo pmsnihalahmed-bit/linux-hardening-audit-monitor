@@ -1,0 +1,8 @@
+--- Linux Security Audit ---
+[PASS] SSH root login disabled
+[PASS] UFW firewall active
+[PASS] Fail2ban running
+[PASS] /etc/shadow permissions safe (640)
+[PASS] only root has UID 0
+--------------------------------
+Final Score: 5 / 5
