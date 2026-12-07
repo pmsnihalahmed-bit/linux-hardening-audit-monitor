@@ -1,0 +1,6 @@
+[Unit]
+Description=System Health and Auth Monitor
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/system_monitor.sh
