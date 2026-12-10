@@ -9,7 +9,7 @@ fi
 
 echo "--- Linux Security Audit ---"
 
-if sudo sshd -T | grep -qi "permitrootlogin no"; then
+if sudo sshd -T | grep -qi "^permitrootlogin no$"; then
 	echo "[PASS] SSH root login disabled"
 	((score++))
 else
@@ -35,7 +35,7 @@ if [ "$perms" = "640" ] || [ "$perms" = "600" ]; then
 	echo  "[PASS] /etc/shadow permissions safe ($perms)"
 	((score++))
 else
-	echo "[FAIL] /etc/sshadow permissions unsage ($perms)"
+	echo "[FAIL] /etc/shadow permissions unsafe ($perms)"
 fi
 
 root_users=$(awk -F: '$3 == 0 {print $1}' /etc/passwd)
@@ -48,3 +48,4 @@ fi
 
 echo "--------------------------------"
 echo "Final Score: $score / 5"
+
